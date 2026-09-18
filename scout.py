@@ -938,7 +938,6 @@ Description:
         max_tokens=500,
         system=MATCHING_CRITERIA,
         messages=[{"role": "user", "content": prompt}],
-        temperature=0,
     )
 
     text = resp.content[0].text.strip()
